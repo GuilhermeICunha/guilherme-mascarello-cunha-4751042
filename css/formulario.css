@@ -1,0 +1,164 @@
+/* -- FALE COMIGO -- */
+.contato-email {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.contato-email-icone {
+    fill: white;
+    flex-shrink: 0;
+}
+
+.contato-email-link {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: white;
+    text-decoration: underline;
+    transition: color .2s ease;
+}
+
+.contato-email-link:hover {
+    color: #c49898;
+}
+
+.contato-divisor {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin: 30px 0;
+}
+
+.contato-btn {
+    margin-left: 250px;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 999px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 14px 30px;
+    cursor: pointer;
+    transition: background .2s ease, color .2s ease;
+}
+
+.contato-btn:hover {
+    background: white;
+    color: #6b5150;
+}
+
+/* -- MODAL -- */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(4px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 99999;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .3s ease;
+}
+
+.modal-overlay.aberto {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal {
+    background: #1a1010;
+    border-radius: 16px;
+    padding: 40px;
+    width: 500px;
+    max-width: 90vw;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.modal-fechar {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+.modal-fechar:hover {
+    color: #c49898;
+}
+
+.modal-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.modal-label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: white;
+}
+
+.modal-input {
+    background: white;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 18px;
+    font-size: 14px;
+    outline: none;
+}
+
+.modal-textarea {
+    font-family: Arial, Helvetica, sans-serif;
+    background: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 18px;
+    font-size: 14px;
+    height: 120px;
+    resize: none;
+    outline: none;
+}
+
+.modal-erro {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #ff6b6b;
+    display: none;
+}
+
+.modal-erro.visivel {
+    display: block;
+}
+
+.modal-sucesso {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #98c49a;
+    text-align: center;
+    display: none;
+    margin: 0;
+}
+
+.modal-sucesso.visivel {
+    display: block;
+}

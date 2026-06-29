@@ -1,0 +1,56 @@
+/* ─── REDES SOCIAIS ─── */
+#menuRedes_Sociais {
+    position: fixed;
+
+    right: 40px;
+    bottom: 30px;
+
+    z-index: 999;
+}
+
+#menuRedes_Sociais ul {
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    gap: 30px;
+}
+
+#menuRedes_Sociais li {
+    margin: 0;
+    padding: 0;
+}
+
+#menuRedes_Sociais a {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    transition: .25s ease;
+}
+
+#menuRedes_Sociais svg {
+    width: 60px;
+    height: 60px;
+
+    fill: #413232;
+
+    transition:
+        fill .25s ease,
+        transform .25s ease;
+}
+
+#menuRedes_Sociais a:hover svg {
+    fill: #ffffff;
+    transform: scale(1.15);
+}

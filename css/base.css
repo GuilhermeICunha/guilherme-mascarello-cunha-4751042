@@ -1,0 +1,391 @@
+body {
+    background-color: #6b5150;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* -- HOME -- */
+#nomePrincipal {
+    white-space: nowrap;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    font-family: sans-serif;
+    font-size: 64px;
+    font-weight: 1000;
+    color: white;
+
+    margin: 0;
+    z-index: 1;
+}
+
+#logoJapao {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50%;
+
+    margin: 0;
+    z-index: 0;
+}
+
+.subtituloHome {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+
+    position: fixed;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    z-index: 1;
+    margin: 0;
+}
+
+#nomeCargo_Japones {
+    top: 75%;
+}
+
+/*-- CONTEÚDO DE PÁGINAS --*/
+.paginaConteudo {
+    position: fixed;
+    top: 0;
+    left: 150px;
+    right: 0px;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: row;
+
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.faixasLaterais {
+    flex-shrink: 0;
+    width: 150px;
+    background-color: #594343;
+}
+
+.paginaInterna {
+    flex: 1;
+    padding: 50px 60px;
+    overflow-y: auto;
+
+    background: #6b5150;
+    backdrop-filter: blur(6px);
+}
+
+.paginaSubtitulo {
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: lowercase;
+    color: white;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+}
+
+.paginaTitulo {
+    font-family: sans-serif;
+    font-size: 42px;
+    color: white;
+    margin: 0 0 30px 0;
+    margin-top: 3px;
+    padding: 0;
+}
+
+.paginaConteudo p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: white;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 0;
+}
+
+.paginaTexto {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* -- FORMAÇÃO -- */
+.formacao-item {
+    margin-bottom: 50px;
+}
+
+.formacao-topo {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 20px;
+}
+
+.formacao-imagem {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.formacao-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+
+.formacao-curso {
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    margin: 0;
+}
+
+.formacao-periodo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #c49898;
+    letter-spacing: 1px;
+}
+
+/* -- PROJETOS -- */
+.projeto-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 50px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.projeto-item:last-child {
+    border-bottom: none; /* remove a linha do último */
+}
+
+.projeto-imagem {
+    width: 160px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.projeto-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.projeto-titulo {
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    margin: 0;
+}
+
+.projeto-tags {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #c49898;
+}
+
+.projeto-descricao {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.7;
+    margin: 0;
+    text-align: left;
+}
+
+.projeto-link {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #c49898;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: color .2s ease;
+    align-self: flex-start;
+}
+
+.projeto-link:hover {
+    color: white;
+}
+
+/* -- SOFTSKILLS -- */
+.skills-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.skill-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.skill-topo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.skill-icone {
+    fill: #c49898;
+    flex-shrink: 0;
+}
+
+.skill-nome {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    flex: 1;
+}
+
+.skill-nivel {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: #c49898;
+    letter-spacing: 1px;
+}
+
+.skill-barra-fundo {
+    width: 100%;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+}
+
+.skill-barra-preenchimento {
+    height: 100%;
+    background: #c49898;
+    border-radius: 999px;
+}
+
+/* -- REPERTÓRIO -- */
+.repertorio {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.repertorio-categoria {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.repertorio-titulo-categoria {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #c49898;
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.repertorio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+}
+
+.repertorio-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.repertorio-nome {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+}
+
+.repertorio-bolinhas {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.bolinha {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.bolinha.cheia {
+    background: #c49898;
+}
+
+.bolinha.vazia {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.repertorio-card-topo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.repertorio-icone {
+    stroke: black;
+    fill: red;
+    flex-shrink: 0;
+}
+
+/* --- LINKS --- */ 
+a.link {
+    position: relative;
+    display: inline-block;
+
+    text-decoration: none;
+    font-size: 16px;   
+    color: #f2d0d0;
+}
+
+a.link:after {
+    content: "";
+ 
+    position: absolute;
+    left: 0;
+    bottom: 4px;
+
+    width: 100%;
+    height: 6px;
+
+    background-color: #e7b6b66c;
+
+    transition: height .25s ease;
+}
+
+a.link:hover::after {
+    height: 20px;
+}

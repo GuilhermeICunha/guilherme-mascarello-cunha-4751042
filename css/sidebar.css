@@ -1,0 +1,127 @@
+/* ─── SIDEBAR PRINCIPAL ─── */
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 150px;
+    height: 100vh;
+
+    background: #693e3e;
+    backdrop-filter: blur(8px);
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 9999;
+}
+
+.menuSuperior {
+    list-style: none;
+    margin: 15px 0 0 0;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 45px;
+}
+
+.menuSuperior li {
+    margin: 0;
+    padding: 0;
+}
+
+.menuSuperior a,
+.menuSuperior button {
+
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+
+    width: 80px;
+    height: 80px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    transition: all 0.25s ease;
+}
+
+.menuSuperior a:hover,
+.menuSuperior button:hover {
+    background-color: #534040;
+}
+
+.menuSuperior svg {
+    fill: #332929;
+    width: 60px;
+    height: 60px;
+
+    display: block;
+
+    transition:
+        fill .2s ease,
+        transform .2s ease;
+}
+
+.menuSuperior svg:hover {
+    transform: scale(1.15);
+    fill: #886661;
+}
+
+/* ícone ativo (menu lateral aberto) */
+.menuSuperior a.ativo svg {
+    fill: #f2d0d0;
+}
+
+.menuInferior {
+    list-style: none;
+    margin-top: auto;
+    margin-bottom: 30px;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.menuInferior li:first-child {
+    border-top: black 2px solid;
+    padding-top: 20px;
+    width: 80%;
+    text-align: center;
+}
+
+#abaContato, #abaContato_Japones {
+    position: relative;
+    display: inline-block;
+
+    font-size: 22px;
+    color: #f2d0d0;
+    text-decoration: none;
+}
+
+#abaContato::after, #abaContato_Japones::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: 1px;
+
+    width: 100%;
+    height: 6px;
+
+    background-color: #e7b6b66c;
+
+    transition: height .25s ease;
+}
+
+#abaContato:hover::after, 
+#abaContato_Japones:hover::after {
+    height: 24px;
+}
